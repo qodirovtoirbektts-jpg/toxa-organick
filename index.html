@@ -1,410 +1,146 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Organick — 100% tabiiy va organik mahsulotlar ekodoʻkoni</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23166534'><path d='M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 008 20C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z'/></svg>">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dehqon savati (Toxa) — Fermer xoʻjaliklaridan sabzavot, meva, asal va sut mahsulotlari</title>
+<meta name="description" content="Mahsulotlarni Toshkent viloyatidagi 14 ta fermer xoʻjaligidan olamiz. Buyurtmani kechqurun bersangiz, ertasiga ertalab uzilgan sabzavot keladi.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--main:#3f6212;--dark:#131d05;--accent:#c2410c;--soft:#f4f8ec;--font:'Manrope'}</style>
 </head>
 <body>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-carrot" aria-hidden="true"></i></span><span>Dehqon savati <small>(Toxa)</small></span></a>
+    <nav class="nav" id="nav" aria-label="Asosiy menyu">
+      <a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#tartib">Qanday ishlaymiz</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a>
+    </nav>
+    <a class="btn small" href="#aloqa">Buyurtma berish</a>
+    <button class="burger" id="burger" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  </div>
+</header>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="container nav-container">
-      <a href="#hero" class="logo">
-        <span class="logo-leaf"><i class="fa-solid fa-apple-whole" aria-hidden="true"></i></span>
-        <span class="logo-name">Organ<span>ick</span></span>
-      </a>
-
-      <input type="checkbox" id="menu-toggle" class="menu-toggle">
-      <label for="menu-toggle" class="burger-btn" aria-label="Menyuni ochish">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
-
-      <nav class="nav-menu">
-        <a href="#haqimizda" class="nav-link">Biz haqimizda</a>
-        <a href="#katalog" class="nav-link">Mahsulotlar</a>
-        <a href="#afzalliklar" class="nav-link">Afzalliklar</a>
-        <a href="#savat" class="nav-link">Eko-savatlar</a>
-        <a href="#fikrlar" class="nav-link">Fikrlar</a>
-        <a href="#buyurtma" class="btn btn-green nav-btn">Buyurtma berish</a>
-      </nav>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="tag">Fermer xoʻjaliklaridan sabzavot, meva, asal va sut mahsulotlari</p>
+      <h1>Bozorga bormasdan — fermerdan toʻgʻridan-toʻgʻri eshigingizgacha</h1>
+      <p class="lead">Mahsulotlarni Toshkent viloyatidagi 14 ta fermer xoʻjaligidan olamiz. Buyurtmani kechqurun bersangiz, ertasiga ertalab uzilgan sabzavot keladi.</p>
+      <div class="actions"><a class="btn" href="#aloqa">Buyurtma berish</a><a class="btn ghost" href="#xizmatlar">Narxlarni koʻrish</a></div>
+      <ul class="facts"><li><i class="fa-solid fa-clock" aria-hidden="true"></i>Yetkazish ertasi kuni</li><li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>14 ta fermer xoʻjaligi</li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>150 000 soʻmdan yetkazish bepul</li></ul>
     </div>
-  </header>
+    <figure class="hero-photo"><img src="img/c05.jpg" alt="Dehqon savati" width="960" height="640"></figure>
+  </div>
+</section>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="bio-badge"><i class="fa-solid fa-leaf" aria-hidden="true"></i> 100% Tabiiy va Sertifikatlangan</div>
-        <h1 class="hero-title">Tabiatning eng toza inʼomlari sizning dasturxoningizda</h1>
-        <p class="hero-desc">
-          Organick — pestitsidlarsiz, kimyoviy oʻgʻitlarsiz yetishtirilgan yangi meva-sabzavotlar, tog‘ asali va fermer sut mahsulotlarini uyingizga tezkor yetkazib beruvchi ekodoʻkon.
-        </p>
-        <div class="hero-actions">
-          <a href="#katalog" class="btn btn-green btn-lg">Katalogga oʻtish</a>
-          <a href="#savat" class="btn btn-outline-green btn-lg">Haftalik savat</a>
-        </div>
-        <div class="hero-perks">
-          <span>✓ GMO va kimyosiz</span>
-          <span>✓ Qulay yetkazib berish</span>
-          <span>✓ Kafolatlangan yangilik</span>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="product-spotlight">
-          <div class="ps-badge">Hafta mahsuloti</div>
-          <div class="spotlight-svg">
-            <svg viewBox="0 0 160 120" width="130" height="96" fill="none">
-              <!-- Honey Jar -->
-              <rect x="55" y="30" width="50" height="70" rx="10" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
-              <rect x="50" y="20" width="60" height="15" rx="4" fill="#a16207"/>
-              <ellipse cx="80" cy="65" rx="18" ry="12" fill="#ca8a04" fill-opacity="0.3"/>
-              <path d="M72 65L78 70L88 60" stroke="#ca8a04" stroke-width="2.5" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div class="spotlight-info">
-            <span class="ps-cat">Tog‘ Asali</span>
-            <h3>Zomin Tog‘ Asali (1 kg)</h3>
-            <p>Hech qanday shakar qoʻshilmagan, 100% tabiiy shifobaxsh yovvoyi tog‘ giyohlari asali.</p>
-            <div class="ps-price-row">
-              <span class="ps-price">125 000 soʻm</span>
-              <a href="#buyurtma" class="btn btn-sm btn-green">Savatga</a>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="sec" id="xizmatlar">
+  <div class="wrap">
+    <div class="head"><h2>Xizmatlar va narxlar</h2><p>Narxlar 2026-yil uchun. Aniq summa buyurtma paytida kelishiladi.</p></div>
+    <div class="tabs" role="tablist"><button type="button" role="tab" data-g="" aria-selected="true">Hammasi</button><button type="button" role="tab" data-g="Sabzavot va meva" aria-selected="false">Sabzavot va meva</button><button type="button" role="tab" data-g="Sut mahsulotlari" aria-selected="false">Sut mahsulotlari</button><button type="button" role="tab" data-g="Asal va quruq meva" aria-selected="false">Asal va quruq meva</button></div>
+    <div class="items" id="items">
+      <article class="item" data-g="Sabzavot va meva">
+        <div><h3>Haftalik sabzavot savati</h3><p>Pomidor, bodring, kartoshka, piyoz, koʻkat — 6 kg</p></div>
+        <div class="price"><b>95 000 soʻm</b><span>/ savat</span><button type="button" class="pick" data-id="x0">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Sabzavot va meva">
+        <div><h3>Mavsumiy mevalar</h3><p>Olma, nok, uzum — 3 kg</p></div>
+        <div class="price"><b>70 000 soʻm</b><span>/ savat</span><button type="button" class="pick" data-id="x1">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Sut mahsulotlari">
+        <div><h3>Qishloq suti</h3><p>Ertalabki sogʻim, 1 litr shishada</p></div>
+        <div class="price"><b>18 000 soʻm</b><span>/ litr</span><button type="button" class="pick" data-id="x2">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Sut mahsulotlari">
+        <div><h3>Suzma</h3><p>Uy suzmasi, 500 g</p></div>
+        <div class="price"><b>32 000 soʻm</b><span>/ dona</span><button type="button" class="pick" data-id="x3">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Sut mahsulotlari">
+        <div><h3>Tvorog</h3><p>5% yogʻli, 500 g</p></div>
+        <div class="price"><b>28 000 soʻm</b><span>/ dona</span><button type="button" class="pick" data-id="x4">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Asal va quruq meva">
+        <div><h3>Togʻ asali</h3><p>Boʻstonliq, 1 kg</p></div>
+        <div class="price"><b>150 000 soʻm</b><span>/ kg</span><button type="button" class="pick" data-id="x5">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Asal va quruq meva">
+        <div><h3>Yongʻoq va mayiz</h3><p>Mahalliy yongʻoq va qora mayiz, 500 g</p></div>
+        <div class="price"><b>60 000 soʻm</b><span>/ paket</span><button type="button" class="pick" data-id="x6">Tanlash</button></div>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- BIZ HAQIMIZDA -->
-  <section class="section bg-light" id="haqimizda">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Falsafamiz</span>
-        <h2 class="section-title">Salomatlik toza ozuqadan boshlanadi</h2>
-        <p class="section-desc">Biz mahsulotlarimiz ekologik toza hududlarda, mehr bilan yetishtirilishini taʼminlaymiz.</p>
-      </div>
-
-      <div class="bio-features">
-        <div class="bf-card">
-          <div class="bf-icon"><i class="fa-solid fa-wheat-awn" aria-hidden="true"></i></div>
-          <h3>Mahalliy fermerlar</h3>
-          <p>Oʻzbekistonning Zomin, Boʻstonliq va Fargʻona vodiysidagi sinalgan ekologik fermer xoʻjaliklari bilan hamkorlik qilamiz.</p>
-        </div>
-        <div class="bf-card">
-          <div class="bf-icon"><i class="fa-solid fa-microscope" aria-hidden="true"></i></div>
-          <h3>Laboratoriya nazorati</h3>
-          <p>Har bir partiya nitratlar va ogʻir metallar miqdori boʻyicha laboratoriya sinovidan oʻtkaziladi.</p>
-        </div>
-        <div class="bf-card">
-          <div class="bf-icon"><i class="fa-solid fa-truck" aria-hidden="true"></i></div>
-          <h3>Tez va ehtiyotkor yetkazish</h3>
-          <p>Maxsus ekologik qutilarda sabzavot va mevalarning yangiligini yoʻqotmasdan eshigingizgacha olib boramiz.</p>
-        </div>
-      </div>
+<section class="sec soft" id="biz-haqimizda">
+  <div class="wrap about">
+    <figure><img src="img/c07.jpg" alt="Dehqon savati" loading="lazy" width="960" height="640"></figure>
+    <div>
+      <h2>Har bir fermerni oʻzimiz borib koʻrganmiz</h2>
+      <p>Biz bilan ishlaydigan fermerlarning xoʻjaliklariga oʻzimiz boramiz: hayvonlar qanday boqilishini, dalaga nima sepilishini koʻramiz. Har bir mahsulot yorligʻida qaysi xoʻjalikdan kelgani yozilgan.</p>
+      <ul class="ticks"><li><i class="fa-solid fa-check" aria-hidden="true"></i>Sut shishalarini qaytarib olamiz</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Yoqmagan mahsulot almashtiriladi</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Haftalik obuna bilan 10% arzon</li></ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- KATALOG -->
-  <section class="section" id="katalog">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Tanlangan mahsulotlar</span>
-        <h2 class="section-title">Eng sara organik mahsulotlarimiz</h2>
-        <p class="section-desc">Har kuni saralangan, eng yangi va mazali neʼmatlar.</p>
-      </div>
+<section class="sec" id="tartib">
+  <div class="wrap">
+    <div class="head"><h2>Qanday ishlaymiz</h2></div>
+    <ol class="steps"><li><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i><h3>Savatni toʻplang</h3><p>Saytda yoki botda</p></li><li><i class="fa-solid fa-comments" aria-hidden="true"></i><h3>Kechqurun buyurtma</h3><p>21:00 gacha</p></li><li><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><h3>Ertalab uzamiz</h3><p>Fermerlar tayyorlaydi</p></li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><h3>Yetkazamiz</h3><p>10:00 – 14:00 oraligʻida</p></li></ol>
+  </div>
+</section>
 
-      <div class="products-grid">
-        <!-- 1 -->
-        <div class="org-card">
-          <div class="org-badge">Organik</div>
-          <div class="org-icon-box"><i class="fa-solid fa-apple-whole" aria-hidden="true"></i></div>
-          <div class="org-body">
-            <span class="org-type">Meva</span>
-            <h3>Boʻstonliq Olmalari</h3>
-            <p>Kimyoviy dorilarsiz yetishtirilgan, shirin va suvli qizil olma (1 kg).</p>
-            <div class="org-footer">
-              <span class="org-price">22 000 soʻm</span>
-              <a href="#buyurtma" class="btn btn-sm btn-outline-green">Xarid qilish</a>
-            </div>
-          </div>
-        </div>
+<section class="sec soft" id="savollar">
+  <div class="wrap narrow">
+    <div class="head"><h2>Koʻp beriladigan savollar</h2></div>
+    <details open><summary>Mahsulotlar organik sertifikatlimi?</summary><p>Hamma fermerlarimizda xalqaro sertifikat yoʻq. Biz kimyoviy oʻgʻitsiz va antibiotiksiz yetishtirishni oʻzimiz tekshiramiz va buni ochiq yozamiz.</p></details>
+    <details><summary>Qaysi tumanlarga yetkazasizlar?</summary><p>Toshkent shahri va Toshkent viloyatining shaharga yaqin tumanlariga.</p></details>
+    <details><summary>Obunani toʻxtatsa boʻladimi?</summary><p>Ha, istalgan hafta botda bir tugma bilan toʻxtatiladi.</p></details>
+  </div>
+</section>
 
-        <!-- 2 -->
-        <div class="org-card">
-          <div class="org-badge">Tabiiy</div>
-          <div class="org-icon-box"><i class="fa-solid fa-carrot" aria-hidden="true"></i></div>
-          <div class="org-body">
-            <span class="org-type">Superfud</span>
-            <h3>Pishgan Hass Avokadosi</h3>
-            <p>Yogʻli va yumshoq mevali, salatlar va nonushtalar uchun mukammal (dona).</p>
-            <div class="org-footer">
-              <span class="org-price">28 000 soʻm</span>
-              <a href="#buyurtma" class="btn btn-sm btn-outline-green">Xarid qilish</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- 3 -->
-        <div class="org-card">
-          <div class="org-badge">Bio-fermer</div>
-          <div class="org-icon-box"><i class="fa-solid fa-glass-water" aria-hidden="true"></i></div>
-          <div class="org-body">
-            <span class="org-type">Sut mahsuloti</span>
-            <h3>Fermer Qaymogʻi va Tvorog</h3>
-            <p>Tabiiy yaylovda boqilgan sigirlar sutidan tayyorlangan toza sut mahsuloti (500 g).</p>
-            <div class="org-footer">
-              <span class="org-price">35 000 soʻm</span>
-              <a href="#buyurtma" class="btn btn-sm btn-outline-green">Xarid qilish</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4 -->
-        <div class="org-card">
-          <div class="org-badge">Zomin</div>
-          <div class="org-icon-box"><i class="fa-solid fa-jar" aria-hidden="true"></i></div>
-          <div class="org-body">
-            <span class="org-type">Quruq meva</span>
-            <h3>Tog‘ Yongʻogʻi Magʻzi</h3>
-            <p>Tog‘ yonbagʻirlaridan yigʻilgan toza, xushxoʻr va yogʻli yongʻoq magʻzi (500 g).</p>
-            <div class="org-footer">
-              <span class="org-price">65 000 soʻm</span>
-              <a href="#buyurtma" class="btn btn-sm btn-outline-green">Xarid qilish</a>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="sec dark" id="aloqa">
+  <div class="wrap contact">
+    <div>
+      <h2>Savat buyurtma qilish</h2>
+      <p>Formani toʻldiring, ish vaqtida 15 daqiqa ichida qoʻngʻiroq qilamiz.</p>
+      <ul class="info">
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+998991880275">+998 99 188 02 75</a></li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Toshkent, Olmazor tumani, Sagʻbon koʻchasi, 3-uy, ombor<small>Moʻljal: «Qoʻylik» bozori yoʻnalishi</small></span></li>
+        <li><i class="fa-solid fa-clock" aria-hidden="true"></i>Har kuni 8:00 – 21:00</li>
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i>savat@dehqon-namuna.uz</li>
+        <li><i class="fa-brands fa-telegram" aria-hidden="true"></i>Telegram: @dehqon_savati</li>
+      </ul>
     </div>
-  </section>
-
-  <!-- AFZALLIKLAR -->
-  <section class="section bg-light" id="afzalliklar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Nega Organick?</span>
-        <h2 class="section-title">Oilangiz salomatligi uchun toʻgʻri tanlov</h2>
-        <p class="section-desc">Biz har bir xaridorga faqat eng toza sifatni taqdim etamiz.</p>
+    <form class="form" id="form" novalidate>
+      <label>Ismingiz<input id="f-name" name="name" autocomplete="name" placeholder="Masalan: Dilnoza" required></label>
+      <label>Telefon raqamingiz<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67" required></label>
+      <label>Xizmat<select id="f-item" name="item"><option value="x0">Haftalik sabzavot savati — 95 000 soʻm</option><option value="x1">Mavsumiy mevalar — 70 000 soʻm</option><option value="x2">Qishloq suti — 18 000 soʻm</option><option value="x3">Suzma — 32 000 soʻm</option><option value="x4">Tvorog — 28 000 soʻm</option><option value="x5">Togʻ asali — 150 000 soʻm</option><option value="x6">Yongʻoq va mayiz — 60 000 soʻm</option></select></label>
+      <div class="row2">
+        <label>Soni<input id="f-extra" name="extra" type="number" min="1" value="1"></label>
+        <label>Yetkazish sanasi<input id="f-date" name="date" type="date"></label>
       </div>
+      <label>Izoh<textarea id="f-note" name="note" rows="3" placeholder="Qoʻshimcha istaklaringiz"></textarea></label>
+      <p class="sum" id="sum" aria-live="polite"></p>
+      <button class="btn wide" type="submit">Buyurtma berish</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
 
-      <div class="pros-grid">
-        <div class="pro-item">
-          <div class="pro-icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
-          <h3>Nitratlarsiz kafolat</h3>
-          <p>Har bir mevada nitrat darajasi belgilangan meʼyordan ancha past boʻlishi qatʼiy tekshiriladi.</p>
-        </div>
-        <div class="pro-item">
-          <div class="pro-icon"><i class="fa-solid fa-box" aria-hidden="true"></i></div>
-          <h3>Eko-qadoqlash</h3>
-          <p>Plastik oʻrniga qayta ishlanadigan qogʻoz xaltalar va paxta sumkalaridan foydalanamiz.</p>
-        </div>
-        <div class="pro-item">
-          <div class="pro-icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
-          <h3>Shu kunning oʻzida yetkazish</h3>
-          <p>Soat 14:00 gacha berilgan barcha buyurtmalar oʻsha kuniyoq eshigingizga olib boriladi.</p>
-        </div>
-        <div class="pro-item">
-          <div class="pro-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
-          <h3>Sifat kafolati</h3>
-          <p>Agar biror mahsulot sifati sizga maʼqul kelmasa, darhol soʻzsiz almashtirib beramiz.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EKO-SAVATLAR -->
-  <section class="section" id="savat">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Qulay toʻplamlar</span>
-        <h2 class="section-title">Haftalik oilaviy organik savatlar</h2>
-        <p class="section-desc">Barcha kerakli sabzavot, meva va koʻkatlar bitta qutida, arzonroq narxda.</p>
-      </div>
-
-      <div class="baskets-grid">
-        <div class="basket-card">
-          <h3>"Vitamin" Savati (5 kg)</h3>
-          <p class="b-desc">1-2 kishi uchun haftalik meva va rezavorlar toʻplami</p>
-          <div class="b-price">140 000 soʻm</div>
-          <ul class="b-list">
-            <li>Olma, nok, banan va apelsin</li>
-            <li>Mavsumiy yangi rezavorlar</li>
-            <li>Tog‘ yongʻogʻi (200 g)</li>
-            <li>Eko-paxta xaltada yetkazish</li>
-          </ul>
-          <a href="#buyurtma" class="btn btn-outline-green btn-block">Buyurtma qilish</a>
-        </div>
-
-        <div class="basket-card featured-basket">
-          <div class="b-ribbon">Eng ommabop</div>
-          <h3>"Oila" Katta Savati (10 kg)</h3>
-          <p class="b-desc">Toʻliq oila uchun sabzavotlar, mevalar va koʻkatlar</p>
-          <div class="b-price">270 000 soʻm</div>
-          <ul class="b-list">
-            <li>Kartoshka, piyoz, sabzi (bio-fermer)</li>
-            <li>Cherri pomidor va mayin bodring</li>
-            <li>Yangi ismaloq, kashnich va shivit</li>
-            <li>Zomin tog‘ asali sovgʻa</li>
-          </ul>
-          <a href="#buyurtma" class="btn btn-green btn-block">Buyurtma qilish</a>
-        </div>
-
-        <div class="basket-card">
-          <h3>"Detoks & Fitnes" Savati</h3>
-          <p class="b-desc">Yashil kokteyllar va sogʻlom taomlar uchun</p>
-          <div class="b-price">190 000 soʻm</div>
-          <ul class="b-list">
-            <li>Avokado, selderey, kivi, yashil olma</li>
-            <li>Brokkoli va qushqoʻnmas</li>
-            <li>Chia va zigʻir urugʻlari</li>
-            <li>Bepul detoks retseptlar kitobi</li>
-          </ul>
-          <a href="#buyurtma" class="btn btn-outline-green btn-block">Buyurtma qilish</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FIKRLAR -->
-  <section class="section bg-light" id="fikrlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Mijozlarimiz</span>
-        <h2 class="section-title">Biz haqimizda xaridorlarimiz nima deydi?</h2>
-        <p class="section-desc">Haqiqiy taʼm va sifatni qadrlovchi insonlar.</p>
-      </div>
-
-      <div class="reviews-grid">
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Farzandlarim uchun mevalarni faqat Organickʼdan olaman. Pomidor va bodringning hidi xuddi bolalikdagi qishloq polizidagidek mazali va toza."</p>
-          <div class="rev-author">
-            <strong>Dildora Karimova</strong>
-            <span>Shifokor-pediatr, Toshkent</span>
-          </div>
-        </div>
-
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Oila savatini har dushanba buyurtma qilamiz. Bozorga borib vaqt sarflashdan qutuldik. Barcha sabzavotlar toza yuvilgan va saralangan holda keladi."</p>
-          <div class="rev-author">
-            <strong>Olimjon Tursunov</strong>
-            <span>Muhandis, Toshkent</span>
-          </div>
-        </div>
-
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Zomin tog‘ asali haqiqatdan ham ajoyib ekan. Shakar aralashmagani darhol bilinadi. Xizmat koʻrsatish va yetkazish madaniyati juda yuqori."</p>
-          <div class="rev-author">
-            <strong>Ziyodaxon Sobirova</strong>
-            <span>Oʻqituvchi, Chirchiq</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BUYURTMA / FORMA -->
-  <section class="section" id="buyurtma">
-    <div class="container">
-      <div class="order-box">
-        <div class="order-info">
-          <span class="sub-title text-white">Tezkor yetkazish</span>
-          <h2 class="order-title">Tabiiy mahsulotlarni uyingizga buyurtma qiling</h2>
-          <p class="order-desc">
-            Quyidagi formani toʻldiring. Operatorimiz buyurtmangizni 10 daqiqa ichida tasdiqlaydi.
-          </p>
-          <div class="order-contacts">
-            <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Toshkent sh., Mirzo Ulugʻbek tumani, Feruza mavzesi, 14-uy</p>
-            <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +998 71 200 55 33</p>
-            <p>⏰ Har kuni: 08:30 — 20:30</p>
-          </div>
-        </div>
-
-        <div class="order-form-container">
-          <form class="order-form" action="#buyurtma" method="get">
-            <div class="form-group">
-              <label for="og-name">Ismingiz</label>
-              <input type="text" id="og-name" placeholder="Masalan: Nodira" required>
-            </div>
-            <div class="form-group">
-              <label for="og-phone">Telefon raqamingiz</label>
-              <input type="tel" id="og-phone" placeholder="+998 90 123 45 67" required>
-            </div>
-            <div class="form-group">
-              <label for="og-item">Mahsulot yoki savat turi</label>
-              <select id="og-item">
-                <option value="basket-family">"Oila" Katta Savati (270 000 soʻm)</option>
-                <option value="basket-vitamin">"Vitamin" Savati (140 000 soʻm)</option>
-                <option value="basket-detox">"Detoks & Fitnes" Savati (190 000 soʻm)</option>
-                <option value="honey">Zomin Tog‘ Asali 1 kg (125 000 soʻm)</option>
-                <option value="other">Alohida mahsulotlar roʻyxati</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="og-address">Yetkazish manzili</label>
-              <input type="text" id="og-address" placeholder="Tuman, koʻcha, uy raqami" required>
-            </div>
-            <button type="submit" class="btn btn-green btn-block btn-lg">Buyurtmani yuborish</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="logo">
-            <span class="logo-leaf"><i class="fa-solid fa-apple-whole" aria-hidden="true"></i></span>
-            <span class="logo-name text-white">Organ<span>ick</span></span>
-          </div>
-          <p class="brand-text">
-            Oʻzbekistonda yetishtirilgan 100% tabiiy va ekologik toza mahsulotlar doʻkoni.
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Boʻlimlar</h4>
-          <ul>
-            <li><a href="#haqimizda">Biz haqimizda</a></li>
-            <li><a href="#katalog">Mahsulotlar katalogi</a></li>
-            <li><a href="#savat">Eko-savatlar</a></li>
-            <li><a href="#afzalliklar">Nega Organick?</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Xizmatlar</h4>
-          <p>Eshikkacha yetkazish</p>
-          <p>Haftalik eko-obuna</p>
-          <p>Sifat kafolati</p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Bogʻlanish</h4>
-          <p>Toshkent sh., Feruza mavzesi, 14-uy</p>
-          <p>+998 71 200 55 33</p>
-          <p>info@organick-namuna.uz</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Organick ekodoʻkoni. Barcha huquqlar himoyalangan.</p>
-        <p class="demo-notice">Bu namunaviy dizayn</p>
-      </div>
-    </div>
-  </footer>
-
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-carrot" aria-hidden="true"></i></span><span>Dehqon savati <small>(Toxa)</small></span></a><p>Fermer xoʻjaliklaridan sabzavot, meva, asal va sut mahsulotlari.</p></div>
+    <div><h3>Boʻlimlar</h3><a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a></div>
+    <div><h3>Aloqa</h3><span>+998 99 188 02 75</span><span>Har kuni 8:00 – 21:00</span></div>
+  </div>
+  <div class="wrap fine">
+    <p>UI namunasi: kompaniya, manzil, telefon va narxlar namuna uchun yozilgan.</p>
+    <p>Suratlar: <a href="https://commons.wikimedia.org/wiki/File:Fresh_vegetables_and_fruits_at_the_market.jpg">FranHogan</a>, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:Honey_spoon.jpg">Fæ</a>, CC BY-SA 3.0 — Wikimedia Commons.</p>
+  </div>
+</footer>
+<script>window.ITEMS=[{"id":"x0","name":"Haftalik sabzavot savati","price":95000},{"id":"x1","name":"Mavsumiy mevalar","price":70000},{"id":"x2","name":"Qishloq suti","price":18000},{"id":"x3","name":"Suzma","price":32000},{"id":"x4","name":"Tvorog","price":28000},{"id":"x5","name":"Togʻ asali","price":150000},{"id":"x6","name":"Yongʻoq va mayiz","price":60000}];</script>
+<script src="app.js"></script>
 </body>
 </html>
-
